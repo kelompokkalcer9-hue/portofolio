@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adit | Portofolio RPL</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: { extend: {
+      colors: { pink: '#F9C6D3', kuning: '#FFF0B3', latar: '#FFFDF7', tinta: '#4A2F3A' },
+      fontFamily: { judul: ['Fraunces', 'serif'], isi: ['Nunito', 'sans-serif'] }
+    } }
+  }
+</script>
+</head>
+<body class="bg-latar text-tinta font-isi min-h-screen flex flex-col">
+
+  <header class="w-full max-w-5xl mx-auto px-6 py-6">
+    <nav class="flex flex-wrap items-center justify-between gap-4">
+      <p class="font-judul text-2xl">Adit</p>
+      <div class="flex gap-5 font-bold text-sm">
+        <a href="#tentang">Tentang</a><a href="#keahlian">Keahlian</a><a href="#proyek">Proyek</a><a href="#kontak">Kontak</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 w-full max-w-5xl mx-auto px-6 py-10 grid md:grid-cols-5 gap-12 items-center">
+    <section class="md:col-span-3">
+      <h1 class="font-judul text-4xl sm:text-5xl lg:text-6xl leading-tight">
+        A journey of Knowledge, Care &amp; Impact
+      </h1>
+      <p class="mt-6 text-lg leading-relaxed max-w-md">
+        Halo, saya Adit, siswa jurusan Rekayasa Perangkat Lunak (RPL) di SMKN 2 Cipatujah.
+      </p>
+      <a href="#proyek" class="inline-block mt-8 rounded-full bg-pink px-7 py-3 font-bold hover:bg-kuning focus:outline-none focus:ring-4 focus:ring-tinta/30">
+        Lihat proyek saya
+      </a>
+    </section>
+
+    <aside id="profil" class="md:col-span-2 relative">
+      <div class="absolute inset-0 bg-pink rounded-t-full translate-x-3 translate-y-3"></div>
+      <div class="relative bg-kuning rounded-t-full px-8 pt-24 pb-10 text-center">
+        <p class="font-judul text-5xl">Adit</p>
+        <dl class="mt-8 space-y-4">
+          <div>
+            <dt class="text-sm">Sekolah</dt>
+            <dd class="font-bold text-lg">SMKN 2 Cipatujah</dd>
+          </div>
+          <div>
+            <dt class="text-sm">Jurusan</dt>
+            <dd class="font-bold text-lg">Rekayasa Perangkat Lunak</dd>
+          </div>
+        </dl>
+      </div>
+    </aside>
+  </main>
+
+  <section id="tentang" class="w-full max-w-5xl mx-auto px-6 py-16">
+    <h2 class="font-judul text-3xl">Tentang saya</h2>
+    <p class="mt-4 max-w-2xl text-lg leading-relaxed">Saya belajar membuat perangkat lunak di SMKN 2 Cipatujah. Saya ingin terus menambah pengetahuan, peduli pada kebutuhan pengguna, dan membuat karya yang bermanfaat.</p>
+  </section>
+  <section id="keahlian" class="w-full max-w-5xl mx-auto px-6 py-16">
+    <h2 class="font-judul text-3xl">Keahlian</h2>
+    <ul class="mt-6 flex flex-wrap gap-3"><li class="rounded-full px-6 py-3 font-bold bg-pink">HTML</li><li class="rounded-full px-6 py-3 font-bold bg-kuning">CSS</li><li class="rounded-full px-6 py-3 font-bold bg-pink">JavaScript</li><li class="rounded-full px-6 py-3 font-bold bg-kuning">Basis Data</li><li class="rounded-full px-6 py-3 font-bold bg-pink">Desain UI</li></ul>
+  </section>
+  <section id="proyek" class="w-full max-w-5xl mx-auto px-6 py-16">
+    <h2 class="font-judul text-3xl">Proyek</h2>
+    <div class="mt-6 grid gap-6 md:grid-cols-3"><article class="rounded-3xl bg-white overflow-hidden shadow-lg shadow-pink/40 transition hover:-translate-y-2">
+          <div class="h-32 bg-pink"></div>
+          <div class="p-6"><h3 class="font-judul text-xl">Web Portofolio</h3><p class="mt-2">Halaman profil responsif dengan Tailwind CSS.</p></div>
+        </article><article class="rounded-3xl bg-white overflow-hidden shadow-lg shadow-pink/40 transition hover:-translate-y-2">
+          <div class="h-32 bg-kuning"></div>
+          <div class="p-6"><h3 class="font-judul text-xl">Aplikasi Kasir</h3><p class="mt-2">Contoh: pencatatan transaksi kantin sekolah.</p></div>
+        </article><article class="rounded-3xl bg-white overflow-hidden shadow-lg shadow-pink/40 transition hover:-translate-y-2">
+          <div class="h-32 bg-gradient-to-r from-pink to-kuning"></div>
+          <div class="p-6"><h3 class="font-judul text-xl">Perpustakaan Digital</h3><p class="mt-2">Contoh: pendataan dan peminjaman buku.</p></div>
+        </article></div>
+  </section>
+  <section id="kontak" class="w-full max-w-xl mx-auto px-6 py-16">
+    <h2 class="font-judul text-3xl">Kontak</h2>
+    <form action="mailto:emailkamu@example.com" method="post" enctype="text/plain" class="mt-6 space-y-4">
+      <input name="Nama" required placeholder="Nama" aria-label="Nama" class="w-full rounded-2xl border-2 border-pink bg-white p-4">
+      <textarea name="Pesan" required rows="4" placeholder="Pesan" aria-label="Pesan" class="w-full rounded-2xl border-2 border-pink bg-white p-4"></textarea>
+      <button class="rounded-full bg-pink px-8 py-3 font-bold hover:bg-kuning">Kirim lewat email</button>
+    </form>
+  </section>
+
+
+  <footer class="text-center text-sm py-6">© 2026 Adit</footer>
+</body>
+</html>
